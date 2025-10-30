@@ -14,7 +14,7 @@ This project focuses on classifying tree leaf images using a pretrained ResNet50
 ---
 
 ## Dataset
-- Dataset: [Add your dataset name or link here]
+- Dataset: lab_split
 - Structure:dataset/ ├── train/ ├── val/ └── test/
 - 
 - Each folder contains class-wise subfolders for tree species.
@@ -44,13 +44,9 @@ This project focuses on classifying tree leaf images using a pretrained ResNet50
 ## Results
 | Metric | Value |
 |--------|--------|
-| Training Accuracy | [Add value]% |
-| Validation Accuracy | [Add value]% |
-| Test Accuracy | [Add value]% |
-
-### Training Graphs
-![Accuracy Plot](results/accuracy_plot.png)
-![Loss Plot](results/loss_plot.png)
+| Training Accuracy | 71.78% |
+| Validation Accuracy | 82.01% |
+| Test Accuracy | 80.24% |
 
 ---
 
@@ -63,7 +59,5 @@ This project focuses on classifying tree leaf images using a pretrained ResNet50
 
 ---
 
-## 👩‍💻 Author
-**names **  
 Project: *Tree Leaf Recognition using Transfer learning*  
-GitHub: [your GitHub username]
+GitHub: https://github.com/tanew1005 
